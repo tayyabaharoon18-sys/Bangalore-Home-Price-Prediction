@@ -17,4 +17,3 @@ This project uses a Machine Learning regression model trained on Bangalore housi
 - jQuery
 - Jupyter Notebook
 
-## 📂 Project Structure
